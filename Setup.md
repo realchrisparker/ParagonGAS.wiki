@@ -23,3 +23,23 @@ Upon opening the project for the first time, you will see errors due to missing 
 # Combat Core Component
 The combat core component has a TArray property called "Attack Types".
 <img width="560" height="777" alt="Screenshot 2025-10-10 132521" src="https://github.com/user-attachments/assets/c12cca2a-6b3a-4033-b630-0085c70e3963" />
+This property drives the combat system. It allows you to add your GAS attacks.
+- Ability Tag: The gameplay tag that associates the combat attack with your GAS ability. They should be the same. The combat system will use this tag to activate your GAS ability.
+- Attack Hand: Tells the system what is the dominant hand causing this attack (Left, Right, Both).
+- Weapon Data: The data file associated with the weapon in the attack. Each attack can have a different weapon. Allows for situations when left hand has a sword and the right hand a gun, etc.
+- Attack Type: The type of attack, such as a light attack, or a heavy, special, etc. Attacks are categorized using this property.
+- Hitbox: Hitbox information. See below.
+- Stamina Cost: Cost of stamina the attack will take from stamina.
+- Damage Effect: The GAS effect used to calculate and inflict damage.
+- Combo Index: The index in the combo chain. See below.
+- Hit Stop: Determines if a successful hit from this attack causes a brief stop upon impact.
+- Hit Stop Duration: How many milliseconds/seconds the hit stop affects gameplay. Default is 0.05.
+- Causes Camera Shake: Determines if a successful hit causes a camera shake effect.
+
+## Hitbox Property
+Hitbox property lets you set the information used by the Hitbox component.
+- Start Socket: Socket name on your weapon skeleton or character skeleton that is used for the weapon sphere trace.
+- End Socket: Socket name on your weapon skeleton or character skeleton that is used for the weapon sphere trace.
+- Radius: Size of the sphere trace.
+- Debug Draw: Determines if the attack sphere sweep is visible on screen.
+The start and end sockets create the world space for the sphere sweep. This allows you to make smaller sphere or larger sphere traces that can conform to larger or smaller weapons.
