@@ -48,4 +48,5 @@ The start and end sockets create the world space for the sphere sweep. This allo
 
 # Animation Montages
 When creating your own Montages to be used inside of GAS Abilities, there are two (UPGAS_GameplayTagNotify) "PGAS Gameplay Tag Notify State" that you need to add for the combat system to properly work.
-<img width="1891" height="888" alt="Screenshot 2025-10-10 132803" src="https://github.com/user-attachments/assets/0edf082c-0a21-4c27-b765-00d4cc76f98d" />
+<img width="864" height="315" alt="Screenshot 2025-10-12 105853" src="https://github.com/user-attachments/assets/77fb7ae6-dbe7-4b09-baaf-67d98781c535" />
+
