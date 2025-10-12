@@ -4,6 +4,10 @@ Paragon GAS (P-GAS) is a gameplay ability system sample that teaches developers 
 Unreal Engine Version: 5.6.1
 
 ***
+> NOTE: This is a sample project and all of its code is provided to you free. You can take, change, and add to your projects in any way you wish. If you find better ways for the code to perform, please share so that all of us may learn. God bless!
+***
+
+***
 > NOTE: This is a sample project and does not represent a completed game.
 ***
 
