@@ -45,3 +45,6 @@ Hitbox property lets you set the information used by the Hitbox component.
 - Radius: Size of the sphere trace.
 - Debug Draw: Determines if the attack sphere sweep is visible on screen.
 The start and end sockets create the world space for the sphere sweep. This allows you to make smaller sphere or larger sphere traces that can conform to larger or smaller weapons.
+
+# Animation Montages
+When creating your own Montages to be used inside of GAS Abilities
