@@ -21,4 +21,4 @@ Upon opening the project for the first time, you will see errors due to missing 
 
 # Combat Core Component
 The combat core component has a TArray property called "Attack Types".
-![alt](url)
+<img width="560" height="777" alt="Screenshot 2025-10-10 132521" src="https://github.com/user-attachments/assets/c12cca2a-6b3a-4033-b630-0085c70e3963" />
