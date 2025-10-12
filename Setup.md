@@ -15,3 +15,10 @@ This means there are Montages and Animation Sequences that are referenced but no
 Each player character has two Animation Blueprints. The first uses the Paragon animations and blendspaces. The second uses the ones I created for the YouTube video series. Both utilize the base class PGAS_PlayerAnimInstanceBase.h, which implements thread-safe updates of variables.
 
 To clarify, I chose to do it this way because the provided Paragon fighting animations from Epic did not fully showcase the combat system. This led me to decide to use licensed animations for the YouTube series, particularly for the concept of chaining attacks to make combos.
+
+# Animation Errors
+Upon opening the project for the first time, you will see errors due to missing elements. The majority of these can be solved by deleting the animation blueprints used for the YouTube series. These ABPs end with the number 2, such as ABP_Countess2, etc.. The normal ABP_Countess and others are the ones that use the free animations that come with the Fab characters.
+
+# Combat Core Component
+The combat core component has a TArray property called "Attack Types".
+![alt](url)
