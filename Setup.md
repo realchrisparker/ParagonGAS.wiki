@@ -37,6 +37,8 @@ This property drives the combat system. It allows you to add your GAS attacks.
 - Causes Camera Shake: Determines if a successful hit causes a camera shake effect.
 
 ## Hitbox Property
+<img width="474" height="140" alt="Screenshot 2025-10-10 134058" src="https://github.com/user-attachments/assets/7df8a07d-e6fb-4799-b795-03a8d22d97aa" />
+
 Hitbox property lets you set the information used by the Hitbox component.
 - Start Socket: Socket name on your weapon skeleton or character skeleton that is used for the weapon sphere trace.
 - End Socket: Socket name on your weapon skeleton or character skeleton that is used for the weapon sphere trace.
