@@ -23,6 +23,7 @@ Upon opening the project for the first time, you will see errors due to missing 
 # Combat Core Component
 The combat core component has a TArray property called "Attack Types".
 <img width="560" height="777" alt="Screenshot 2025-10-10 132521" src="https://github.com/user-attachments/assets/c12cca2a-6b3a-4033-b630-0085c70e3963" />
+
 This property drives the combat system. It allows you to add your GAS attacks.
 - Ability Tag: The gameplay tag that associates the combat attack with your GAS ability. They should be the same. The combat system will use this tag to activate your GAS ability.
 - Attack Hand: Tells the system what is the dominant hand causing this attack (Left, Right, Both).
@@ -46,7 +47,13 @@ Hitbox property lets you set the information used by the Hitbox component.
 - Debug Draw: Determines if the attack sphere sweep is visible on screen.
 The start and end sockets create the world space for the sphere sweep. This allows you to make smaller sphere or larger sphere traces that can conform to larger or smaller weapons.
 
+## Combo Index Property
+This property is of Int value. Starting at zero and growing to the number of combos that are chained. Combos are evaluated based on the current attacks' type. For example, light attacks are changed with other light attacks. Heavy attacks are changed to other heavy attacks, and so on. The system will look for the next combo in the chain. First attack should have Combo Index value of 0, the next in the chain 1, and so on.
+
 # Animation Montages
 When creating your own Montages to be used inside of GAS Abilities, there are two (UPGAS_GameplayTagNotify) "PGAS Gameplay Tag Notify State" that you need to add for the combat system to properly work.
+
 <img width="864" height="315" alt="Screenshot 2025-10-12 105853" src="https://github.com/user-attachments/assets/77fb7ae6-dbe7-4b09-baaf-67d98781c535" />
+Set the first notify state "Notify Id" property to "Attack". This is a window notify state, so the system will process the start and end of the notify. This means you should extend it as far as necessary to accommodate the actual attack. During this window, the Hitbox is activated and hits are registered from the sweeps.
+Set the second notify state "Notify Id" property to "Combo". This is a window notify state, and tells the system that the combo window is open. Extend this as wide as you need. The larger the window, the easier combos are to execute.
 
